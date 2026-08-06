@@ -1081,6 +1081,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d2420b70dc5f14f4c8bb4d1b0a34004f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  bestScoreText: {fileID: 1024787112}
 --- !u!1 &1379185214
 GameObject:
   m_ObjectHideFlags: 0

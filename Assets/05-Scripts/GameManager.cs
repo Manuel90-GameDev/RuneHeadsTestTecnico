@@ -16,6 +16,8 @@ public class GameManager : MonoBehaviour
         Instance = this;
 
         DontDestroyOnLoad(gameObject);
+
+        LoadRecord();
     }
     #endregion
 
@@ -23,12 +25,14 @@ public class GameManager : MonoBehaviour
     private CanvasManagerGame canvasaGameScene;
     private int score = 0;
     [SerializeField] private float duration = 30f;
+    private int bestScore = 0;
     #endregion
 
     #region PROPERTIES
     public CanvasManagerGame CanvasGameScene { get => canvasaGameScene; set => canvasaGameScene = value; }
     public int Score { get => score; set => score = value; }
     public float Duration { get => duration; set => duration = value; }
+    public int BestScore { get => bestScore; set => bestScore = value; }
     #endregion
 
     #region UNITY_METHODS
@@ -57,15 +61,20 @@ public class GameManager : MonoBehaviour
     {
         Time.timeScale = 0f;
 
-        //TODO:
-        /* 
-         * Deve aggiornare il PlayerPref quando ci sarà
-         */
+        if (score > bestScore)
+        {
+            bestScore = score;
+            PlayerPrefs.SetInt("BestScore", bestScore);
+        }
 
         canvasaGameScene.TimeOut.SetActive(true);
     }
     #endregion
 
     #region PRIVATE_METHODS
+    private void LoadRecord()
+    {
+        bestScore = PlayerPrefs.GetInt("BestScore", 0);
+    }
     #endregion
 }
