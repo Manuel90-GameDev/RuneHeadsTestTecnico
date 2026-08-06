@@ -19,6 +19,16 @@ public class GameManager : MonoBehaviour
     }
     #endregion
 
+    #region FIELDS
+    private CanvasManagerGame canvasaGameScene;
+    private int score = 0;
+    #endregion
+
+    #region PROPERTIES
+    public CanvasManagerGame CanvasGameScene { get => canvasaGameScene; set => canvasaGameScene = value; }
+    public int Score { get => score; set => score = value; }
+    #endregion
+
     #region UNITY_METHODS
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -34,6 +44,12 @@ public class GameManager : MonoBehaviour
     #endregion
 
     #region PUBLIC_METHODS
+    public void AddScore()
+    {
+        score++;
+
+        canvasaGameScene.UpdateScore(score);
+    }
     #endregion
 
     #region PRIVATE_METHODS

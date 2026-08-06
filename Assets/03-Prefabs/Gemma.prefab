@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 4844077893062600388}
   - component: {fileID: 6713382679549260471}
   - component: {fileID: 5765749452248638934}
+  - component: {fileID: 974971709808473159}
   m_Layer: 0
   m_Name: Gemma
   m_TagString: Gem
@@ -108,3 +109,15 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &974971709808473159
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2095481442006821572}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d229bb675afa9ca449543c917bb7701a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 

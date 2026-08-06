@@ -853,6 +853,7 @@ GameObject:
   - component: {fileID: 1325003122}
   - component: {fileID: 1325003121}
   - component: {fileID: 1325003120}
+  - component: {fileID: 1325003125}
   - component: {fileID: 1325003124}
   m_Layer: 5
   m_Name: CanvasGameScene
@@ -959,6 +960,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   duration: 30
   timerText: {fileID: 710293560}
+--- !u!114 &1325003125
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1325003119}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e0e1a4fbf659bf4397177c7df76751a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  testoScore: {fileID: 1180621025}
 --- !u!1 &1508553055
 GameObject:
   m_ObjectHideFlags: 0
@@ -974,10 +988,9 @@ GameObject:
   - component: {fileID: 1508553062}
   - component: {fileID: 1508553061}
   - component: {fileID: 1508553060}
-  - component: {fileID: 1508553063}
   m_Layer: 0
   m_Name: Player
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1146,19 +1159,6 @@ CharacterController:
   m_SkinWidth: 0.01
   m_MinMoveDistance: 0.001
   m_Center: {x: 0, y: 0, z: 0}
---- !u!114 &1508553063
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1508553055}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7154fff517ed4444dac0274ccdb60222, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  scoreText: {fileID: 1180621025}
 --- !u!1 &1641541076
 GameObject:
   m_ObjectHideFlags: 0
