@@ -65,6 +65,8 @@ public class GameManager : MonoBehaviour
          * 
          * Successivamente deve aggiornare il PlayerPref quando ci sarà
          */
+
+        canvasaGameScene.TimeOut.SetActive(true);
     }
     #endregion
 

@@ -1576,6 +1576,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   testoScore: {fileID: 1180621025}
   timerText: {fileID: 710293560}
+  timeOutGameObject: {fileID: 1438065981}
+  finalScore: {fileID: 2050979313}
 --- !u!1 &1438065981
 GameObject:
   m_ObjectHideFlags: 0

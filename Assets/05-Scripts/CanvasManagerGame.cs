@@ -7,7 +7,10 @@ public class CanvasManagerGame : MonoBehaviour
 {
     [SerializeField] private TextMeshProUGUI testoScore;
     [SerializeField] private TextMeshProUGUI timerText;
-    
+    [SerializeField] private GameObject timeOutGameObject;
+    [SerializeField] private TextMeshProUGUI finalScore;
+
+    public GameObject TimeOut { get => timeOutGameObject; set => timeOutGameObject = value; }
 
     private float timeRemaining;
 
@@ -28,17 +31,23 @@ public class CanvasManagerGame : MonoBehaviour
 
     public void ReloadGame()
     {
+        Time.timeScale = 1f;
+        GameManager.Instance.Score = 0;
         SceneManager.LoadScene("GameScene");
     }
 
     public void ToHomeScene()
     {
-        SceneManager.LoadScene("GameScene");
+        Time.timeScale = 1f;
+        GameManager.Instance.Score = 0;
+        SceneManager.LoadScene("HomeScene");
     }
 
     public void UpdateScore(int value)
     {
         testoScore.text = value.ToString();
+
+        finalScore.text = value.ToString();
     }
 
     private IEnumerator TimerRoutine()
