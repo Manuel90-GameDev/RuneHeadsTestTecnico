@@ -58,12 +58,8 @@ public class GameManager : MonoBehaviour
         Time.timeScale = 0f;
 
         //TODO:
-        /* Aprire una schermata per:
-         * - ricominciare la partita
-         * - tornare alla home
-         * - mostra il punteggio totalizzato
-         * 
-         * Successivamente deve aggiornare il PlayerPref quando ci sarà
+        /* 
+         * Deve aggiornare il PlayerPref quando ci sarà
          */
 
         canvasaGameScene.TimeOut.SetActive(true);
