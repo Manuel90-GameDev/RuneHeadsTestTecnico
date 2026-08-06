@@ -22,11 +22,13 @@ public class GameManager : MonoBehaviour
     #region FIELDS
     private CanvasManagerGame canvasaGameScene;
     private int score = 0;
+    [SerializeField] private float duration = 30f;
     #endregion
 
     #region PROPERTIES
     public CanvasManagerGame CanvasGameScene { get => canvasaGameScene; set => canvasaGameScene = value; }
     public int Score { get => score; set => score = value; }
+    public float Duration { get => duration; set => duration = value; }
     #endregion
 
     #region UNITY_METHODS
@@ -49,6 +51,20 @@ public class GameManager : MonoBehaviour
         score++;
 
         canvasaGameScene.UpdateScore(score);
+    }
+
+    public void EndGame()
+    {
+        Time.timeScale = 0f;
+
+        //TODO:
+        /* Aprire una schermata per:
+         * - ricominciare la partita
+         * - tornare alla home
+         * - mostra il punteggio totalizzato
+         * 
+         * Successivamente deve aggiornare il PlayerPref quando ci sarà
+         */
     }
     #endregion
 
