@@ -9,6 +9,7 @@ public class CanvasManagerHome : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        GameManager.Instance.LoadRecord();
         bestScoreText.text = GameManager.Instance.BestScore.ToString();
     }
 

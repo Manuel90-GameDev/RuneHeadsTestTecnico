@@ -36,11 +36,10 @@ public class CanvasManagerGame : MonoBehaviour
         SceneManager.LoadScene("GameScene");
     }
 
-    public void ToHomeScene()
+    public void ToResultScene()
     {
         Time.timeScale = 1f;
-        GameManager.Instance.Score = 0;
-        SceneManager.LoadScene("HomeScene");
+        SceneManager.LoadScene("ResultsScene");
     }
 
     public void UpdateScore(int value)

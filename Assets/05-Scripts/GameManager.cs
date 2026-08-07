@@ -16,8 +16,6 @@ public class GameManager : MonoBehaviour
         Instance = this;
 
         DontDestroyOnLoad(gameObject);
-
-        LoadRecord();
     }
     #endregion
 
@@ -61,20 +59,15 @@ public class GameManager : MonoBehaviour
     {
         Time.timeScale = 0f;
 
-        if (score > bestScore)
-        {
-            bestScore = score;
-            PlayerPrefs.SetInt("BestScore", bestScore);
-        }
-
         canvasaGameScene.TimeOut.SetActive(true);
+    }
+
+    public void LoadRecord()
+    {
+        bestScore = PlayerPrefs.GetInt("BestScore", 0);
     }
     #endregion
 
     #region PRIVATE_METHODS
-    private void LoadRecord()
-    {
-        bestScore = PlayerPrefs.GetInt("BestScore", 0);
-    }
     #endregion
 }
