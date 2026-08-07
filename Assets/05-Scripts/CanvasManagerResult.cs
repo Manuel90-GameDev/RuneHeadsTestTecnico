@@ -4,10 +4,13 @@ using UnityEngine.SceneManagement;
 
 public class CanvasManagerResult : MonoBehaviour
 {
+    #region FIELDS
     [SerializeField] private TextMeshProUGUI finalScoreText;
     [SerializeField] private TextMeshProUGUI bestScoreText;
     [SerializeField] private TextMeshProUGUI recordMessage;
+    #endregion
 
+    #region UNITY_METHODS
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -39,9 +42,12 @@ public class CanvasManagerResult : MonoBehaviour
     {
         
     }
+    #endregion
 
+    #region PUBLIC_METHODS
     public void ToHomeScene()
     {
         SceneManager.LoadScene("HomeScene");
     }
+    #endregion
 }

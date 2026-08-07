@@ -5,15 +5,19 @@ using UnityEngine.SceneManagement;
 
 public class CanvasManagerGame : MonoBehaviour
 {
+    #region FIELDS
     [SerializeField] private TextMeshProUGUI testoScore;
     [SerializeField] private TextMeshProUGUI timerText;
     [SerializeField] private GameObject timeOutGameObject;
     [SerializeField] private TextMeshProUGUI finalScore;
-
-    public GameObject TimeOut { get => timeOutGameObject; set => timeOutGameObject = value; }
-
     private float timeRemaining;
+    #endregion
 
+    #region PROPERTIES
+    public GameObject TimeOut { get => timeOutGameObject; set => timeOutGameObject = value; }
+    #endregion
+
+    #region UNITY_METHODS
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -28,7 +32,9 @@ public class CanvasManagerGame : MonoBehaviour
     {
         
     }
+    #endregion
 
+    #region PUBLIC_METHODS
     public void ReloadGame()
     {
         Time.timeScale = 1f;
@@ -48,7 +54,9 @@ public class CanvasManagerGame : MonoBehaviour
 
         finalScore.text = value.ToString();
     }
+    #endregion
 
+    #region PRIVATE_MEGHODS
     private IEnumerator TimerRoutine()
     {
         while (timeRemaining > 0f)
@@ -65,4 +73,5 @@ public class CanvasManagerGame : MonoBehaviour
     {
         timerText.text = Mathf.Ceil(timeRemaining).ToString();
     }
+    #endregion
 }
